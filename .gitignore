@@ -1,0 +1,15 @@
+.idea/
+
+__pycache__/
+*.py[cod]
+
+*.so
+.nfs*
+
+.ipynb_checkpoints
+.DS_Store
+CMakeLists.txt
+cmake-build-*/
+data/
+output*/
+nohup.out
