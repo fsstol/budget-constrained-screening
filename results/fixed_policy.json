@@ -1,0 +1,557 @@
+{
+ "oneway": {
+  "Base case": {
+   "P16": 0.020976896267917468,
+   "opt_extra": 47.76222375985489,
+   "opt_cost": -0.0002802803787632646,
+   "opt_worse_groups": [
+    "Hispanic",
+    "Other"
+   ],
+   "opt_max_harm": 146.00974202811074,
+   "eq_extra": 36.35470190827897,
+   "eq_cost": -3.5097104906456345e-05,
+   "eq_worse_groups": [],
+   "eq_max_harm": -10.661425286895113,
+   "reopt_extra": 47.76222375985489
+  },
+  "Black share x0.5": {
+   "P16": 0.02053224316766071,
+   "opt_extra": 37.16163729861263,
+   "opt_cost": -0.007093078789836782,
+   "opt_worse_groups": [
+    "Hispanic",
+    "Other"
+   ],
+   "opt_max_harm": 146.00974202811074,
+   "eq_extra": 24.886978510715863,
+   "eq_cost": -0.0068291035721744775,
+   "eq_worse_groups": [],
+   "eq_max_harm": -10.661425286895113,
+   "reopt_extra": 47.438404336738046
+  },
+  "Black share x2": {
+   "P16": 0.021856523760662702,
+   "opt_extra": 68.73265505820264,
+   "opt_cost": 0.013173563568549707,
+   "opt_worse_groups": [
+    "Hispanic",
+    "Other"
+   ],
+   "opt_max_harm": 146.00974202811074,
+   "eq_extra": 59.04053221929967,
+   "eq_cost": 0.013381636705841027,
+   "eq_worse_groups": [],
+   "eq_max_harm": -10.661425286895113,
+   "reopt_extra": 46.8546730651661
+  },
+  "Equal population shares": {
+   "P16": 0.020335324263912345,
+   "opt_extra": 19.565335463651163,
+   "opt_cost": -0.021837014245242536,
+   "opt_worse_groups": [
+    "Hispanic",
+    "Other"
+   ],
+   "opt_max_harm": 146.00974202811074,
+   "eq_extra": 60.30930216786787,
+   "eq_cost": 0.013696239349449302,
+   "eq_worse_groups": [],
+   "eq_max_harm": -10.661425286895113,
+   "reopt_extra": 51.16666421925292
+  },
+  "Sensitivity 0.75": {
+   "P16": 0.02168157484573541,
+   "opt_extra": 36.42160920725029,
+   "opt_cost": 0.001245360925837602,
+   "opt_worse_groups": [
+    "Hispanic",
+    "Other"
+   ],
+   "opt_max_harm": 143.0971465615707,
+   "eq_extra": 24.91401121049175,
+   "eq_cost": 0.0014810190012306546,
+   "eq_worse_groups": [],
+   "eq_max_harm": -0.034481688931248256,
+   "reopt_extra": 34.31146697609848
+  },
+  "Sensitivity 0.95": {
+   "P16": 0.020529173687804728,
+   "opt_extra": 55.88674972468975,
+   "opt_cost": -0.0014174359112768542,
+   "opt_worse_groups": [
+    "Hispanic",
+    "Other"
+   ],
+   "opt_max_harm": 146.2417321143156,
+   "eq_extra": 44.69878505478399,
+   "eq_cost": -0.0011949864650347974,
+   "eq_worse_groups": [],
+   "eq_max_harm": -16.964248412649866,
+   "reopt_extra": 57.400386202255405
+  },
+  "Specificity 0.85": {
+   "P16": 0.020976896267917468,
+   "opt_extra": 47.76222375985489,
+   "opt_cost": -0.0006481156882082173,
+   "opt_worse_groups": [
+    "Hispanic",
+    "Other"
+   ],
+   "opt_max_harm": 146.00974202811074,
+   "eq_extra": 36.35470190827897,
+   "eq_cost": -0.0005704940553216131,
+   "eq_worse_groups": [],
+   "eq_max_harm": -10.661425286895113,
+   "reopt_extra": 47.89886696340215
+  },
+  "Specificity 0.93": {
+   "P16": 0.020976896267917468,
+   "opt_extra": 47.76222375985489,
+   "opt_cost": 0.0001237904386435229,
+   "opt_worse_groups": [
+    "Hispanic",
+    "Other"
+   ],
+   "opt_max_harm": 146.00974202811074,
+   "eq_extra": 36.35470190827897,
+   "eq_cost": 0.0005530418742407672,
+   "eq_worse_groups": [],
+   "eq_max_harm": -10.661425286895113,
+   "reopt_extra": 47.44397880539139
+  },
+  "Screening cost x0.5": {
+   "P16": 0.020976896267917468,
+   "opt_extra": 47.76222375985489,
+   "opt_cost": -0.0036414405537631422,
+   "opt_worse_groups": [
+    "Hispanic",
+    "Other"
+   ],
+   "opt_max_harm": 146.00974202811074,
+   "eq_extra": 36.35470190827897,
+   "eq_cost": -0.0024542671441684094,
+   "eq_worse_groups": [],
+   "eq_max_harm": -10.661425286895113,
+   "reopt_extra": 56.876462423197104
+  },
+  "Screening cost x1.5": {
+   "P16": 0.020976896267917468,
+   "opt_extra": 47.76222375985489,
+   "opt_cost": 0.0022445454785058327,
+   "opt_worse_groups": [
+    "Hispanic",
+    "Other"
+   ],
+   "opt_max_harm": 146.00974202811074,
+   "eq_extra": 36.35470190827897,
+   "eq_cost": 0.001782127528924038,
+   "eq_worse_groups": [],
+   "eq_max_harm": -10.661425286895113,
+   "reopt_extra": 44.55151455088069
+  },
+  "False-positive cost x0.5": {
+   "P16": 0.020976896267917468,
+   "opt_extra": 47.76222375985489,
+   "opt_cost": 0.00027118384422575303,
+   "opt_worse_groups": [
+    "Hispanic",
+    "Other"
+   ],
+   "opt_max_harm": 146.00974202811074,
+   "eq_extra": 36.35470190827897,
+   "eq_cost": 0.0007675780479947658,
+   "eq_worse_groups": [],
+   "eq_max_harm": -10.661425286895113,
+   "reopt_extra": 47.34452776482198
+  },
+  "False-positive cost x1.5": {
+   "P16": 0.020976896267917468,
+   "opt_extra": 47.76222375985489,
+   "opt_cost": -0.0007991374697342568,
+   "opt_worse_groups": [
+    "Hispanic",
+    "Other"
+   ],
+   "opt_max_harm": 146.00974202811074,
+   "eq_extra": 36.35470190827897,
+   "eq_cost": -0.0007903114551173207,
+   "eq_worse_groups": [],
+   "eq_max_harm": -10.661425286895113,
+   "reopt_extra": 47.989110671290554
+  },
+  "Initial treatment cost x0.5": {
+   "P16": 0.020976896267917468,
+   "opt_extra": 47.76222375985489,
+   "opt_cost": 8.491695503320962e-05,
+   "opt_worse_groups": [
+    "Hispanic",
+    "Other"
+   ],
+   "opt_max_harm": 146.00974202811074,
+   "eq_extra": 36.35470190827897,
+   "eq_cost": -0.00043161167117433674,
+   "eq_worse_groups": [],
+   "eq_max_harm": -10.661425286895113,
+   "reopt_extra": 47.44397880539139
+  },
+  "Initial treatment cost x1.5": {
+   "P16": 0.020976896267917468,
+   "opt_extra": 47.76222375985489,
+   "opt_cost": -0.0005143722153027053,
+   "opt_worse_groups": [
+    "Hispanic",
+    "Other"
+   ],
+   "opt_max_harm": 146.00974202811074,
+   "eq_extra": 36.35470190827897,
+   "eq_cost": 0.00021906910728386464,
+   "eq_worse_groups": [],
+   "eq_max_harm": -10.661425286895113,
+   "reopt_extra": 48.04845890372944
+  },
+  "Terminal-care cost x0.5": {
+   "P16": 0.020976896267917468,
+   "opt_extra": 47.76222375985489,
+   "opt_cost": 0.001959438851592221,
+   "opt_worse_groups": [
+    "Hispanic",
+    "Other"
+   ],
+   "opt_max_harm": 146.00974202811074,
+   "eq_extra": 36.35470190827897,
+   "eq_cost": 0.0016742855446219007,
+   "eq_worse_groups": [],
+   "eq_max_harm": -10.661425286895113,
+   "reopt_extra": 44.55151455088069
+  },
+  "Terminal-care cost x1.5": {
+   "P16": 0.020976896267917468,
+   "opt_extra": 47.76222375985489,
+   "opt_cost": -0.0021749606190855086,
+   "opt_worse_groups": [
+    "Hispanic",
+    "Other"
+   ],
+   "opt_max_harm": 146.00974202811074,
+   "eq_extra": 36.35470190827897,
+   "eq_cost": -0.0014811415399922367,
+   "eq_worse_groups": [],
+   "eq_max_harm": -10.661425286895113,
+   "reopt_extra": 51.10562969046634
+  },
+  "Progression u1->u2, 95% CI low": {
+   "P16": 0.017478522654454584,
+   "opt_extra": 58.8099408256236,
+   "opt_cost": -0.002431474326398453,
+   "opt_worse_groups": [
+    "Hispanic",
+    "Other"
+   ],
+   "opt_max_harm": 106.73089414225227,
+   "eq_extra": 51.65242014473631,
+   "eq_cost": -0.003054591335539869,
+   "eq_worse_groups": [],
+   "eq_max_harm": -22.18910199067014,
+   "reopt_extra": 61.821295687486746
+  },
+  "Progression u1->u2, 95% CI high": {
+   "P16": 0.024938471523714853,
+   "opt_extra": 24.727908543871468,
+   "opt_cost": 0.003170397434012262,
+   "opt_worse_groups": [
+    "Hispanic",
+    "Other"
+   ],
+   "opt_max_harm": 187.79540117509555,
+   "eq_extra": 7.6180527208223605,
+   "eq_cost": 0.004398886790544898,
+   "eq_worse_groups": [
+    "White",
+    "Other"
+   ],
+   "eq_max_harm": 24.491468188060292,
+   "reopt_extra": 24.65360639744389
+  },
+  "Symptomatic detection u1->t1, 95% CI low": {
+   "P16": 0.022425968649330708,
+   "opt_extra": 66.89689858772607,
+   "opt_cost": -0.002611475407337749,
+   "opt_worse_groups": [
+    "Hispanic",
+    "Other"
+   ],
+   "opt_max_harm": 167.385363056689,
+   "eq_extra": 54.46526221488911,
+   "eq_cost": -0.002135772354103782,
+   "eq_worse_groups": [],
+   "eq_max_harm": -25.121453800788437,
+   "reopt_extra": 71.49012326507949
+  },
+  "Symptomatic detection u1->t1, 95% CI high": {
+   "P16": 0.019253834671395888,
+   "opt_extra": 28.463813816390072,
+   "opt_cost": 0.002134256639465315,
+   "opt_worse_groups": [
+    "Hispanic",
+    "Other"
+   ],
+   "opt_max_harm": 120.01663477377717,
+   "eq_extra": 18.322685105155028,
+   "eq_cost": 0.0020919533892014286,
+   "eq_worse_groups": [
+    "White",
+    "Other"
+   ],
+   "eq_max_harm": 4.501721171761009,
+   "reopt_extra": 26.102466876636033
+  },
+  "Symptomatic detection u2->t2, 95% CI low": {
+   "P16": 0.020687026135670146,
+   "opt_extra": 47.470377978119785,
+   "opt_cost": -0.0002679092008055495,
+   "opt_worse_groups": [
+    "Hispanic",
+    "Other"
+   ],
+   "opt_max_harm": 142.35146486012619,
+   "eq_extra": 36.66438261705693,
+   "eq_cost": -0.00012126146676261218,
+   "eq_worse_groups": [],
+   "eq_max_harm": -10.98070239993216,
+   "reopt_extra": 47.791957027807506
+  },
+  "Symptomatic detection u2->t2, 95% CI high": {
+   "P16": 0.021191330686200043,
+   "opt_extra": 47.18679346675421,
+   "opt_cost": -0.0002111807944441546,
+   "opt_worse_groups": [
+    "Hispanic",
+    "Other"
+   ],
+   "opt_max_harm": 149.19827562141376,
+   "eq_extra": 35.19590807354797,
+   "eq_cost": 0.00012085011410145619,
+   "eq_worse_groups": [],
+   "eq_max_harm": -9.015716127788037,
+   "reopt_extra": 47.18679346675421
+  },
+  "Post-diagnosis death rates x0.8": {
+   "P16": 0.017731716798458554,
+   "opt_extra": 44.24130256915279,
+   "opt_cost": 3.671032761798365e-05,
+   "opt_worse_groups": [
+    "Hispanic",
+    "Other"
+   ],
+   "opt_max_harm": 122.54930126011868,
+   "eq_extra": 34.76580292388794,
+   "eq_cost": 0.00011682243895005939,
+   "eq_worse_groups": [],
+   "eq_max_harm": -10.982126609370562,
+   "reopt_extra": 44.170718854514085
+  },
+  "Post-diagnosis death rates x1.2": {
+   "P16": 0.023898038328139474,
+   "opt_extra": 49.585295929753876,
+   "opt_cost": -0.00044483411250184623,
+   "opt_worse_groups": [
+    "Hispanic",
+    "Other"
+   ],
+   "opt_max_harm": 167.10508481063079,
+   "eq_extra": 36.40119274914179,
+   "eq_cost": -5.397827739916927e-05,
+   "eq_worse_groups": [],
+   "eq_max_harm": -7.842636183038806,
+   "reopt_extra": 50.01267022267282
+  },
+  "Onset rates x0.9": {
+   "P16": 0.01897648847166108,
+   "opt_extra": 42.820925188373145,
+   "opt_cost": 7.073004334223754e-06,
+   "opt_worse_groups": [
+    "Hispanic",
+    "Other"
+   ],
+   "opt_max_harm": 132.0908261658366,
+   "eq_extra": 32.35849834632744,
+   "eq_cost": -6.696076449397292e-05,
+   "eq_worse_groups": [],
+   "eq_max_harm": -9.32835151981129,
+   "reopt_extra": 42.77044242523634
+  },
+  "Onset rates x1.1": {
+   "P16": 0.0229568397794625,
+   "opt_extra": 52.73836612639249,
+   "opt_cost": -0.0005441260378380441,
+   "opt_worse_groups": [
+    "Hispanic",
+    "Other"
+   ],
+   "opt_max_harm": 159.78177191342638,
+   "eq_extra": 40.426559541368796,
+   "eq_cost": -2.354295841611176e-05,
+   "eq_worse_groups": [],
+   "eq_max_harm": -12.051641812884858,
+   "reopt_extra": 52.898832123028996
+  },
+  "Common female life table": {
+   "P16": 0.02073294373350383,
+   "opt_extra": 51.75038023209622,
+   "opt_cost": -0.000868531255740046,
+   "opt_worse_groups": [
+    "Hispanic",
+    "Other"
+   ],
+   "opt_max_harm": 115.6228782525465,
+   "eq_extra": 37.180606033981874,
+   "eq_cost": -0.00013663082958337291,
+   "eq_worse_groups": [],
+   "eq_max_harm": -10.55896213088825,
+   "reopt_extra": 52.84103306624627
+  }
+ },
+ "recal": {
+  "Also calibrated to CISNET reduction, biennial 40-74": {
+   "P16": 0.02196435260359736,
+   "opt_extra": 0.7017761720032323,
+   "opt_cost": 0.00663373766886477,
+   "opt_worse_groups": [
+    "Hispanic",
+    "Other"
+   ],
+   "opt_max_harm": 166.68243347191734,
+   "eq_extra": -15.176189981735977,
+   "eq_cost": 0.007911489927452386,
+   "eq_worse_groups": [
+    "White",
+    "Other"
+   ],
+   "eq_max_harm": 45.02341785347329,
+   "reopt_extra": 11.28134642943597
+  },
+  "Screening uptake x0.7": {
+   "P16": 0.019755613546093665,
+   "opt_extra": 55.73996990205394,
+   "opt_cost": -0.0016774526722631578,
+   "opt_worse_groups": [
+    "Hispanic",
+    "Other"
+   ],
+   "opt_max_harm": 129.9069906007243,
+   "eq_extra": 47.135160190371614,
+   "eq_cost": -0.0019337089759513537,
+   "eq_worse_groups": [],
+   "eq_max_harm": -18.689412930670418,
+   "reopt_extra": 57.46564492493111
+  },
+  "Screening uptake x1.2": {
+   "P16": 0.021885262434110243,
+   "opt_extra": 41.11726351823525,
+   "opt_cost": 0.0008301536595394232,
+   "opt_worse_groups": [
+    "Hispanic",
+    "Other"
+   ],
+   "opt_max_harm": 158.58050435763553,
+   "eq_extra": 27.402098243111197,
+   "eq_cost": 0.0014470680894680399,
+   "eq_worse_groups": [
+    "White"
+   ],
+   "eq_max_harm": 1.6125693462328006,
+   "reopt_extra": 40.01355747308248
+  },
+  "Sensitivity 0.75": {
+   "P16": 0.020884958051814305,
+   "opt_extra": 42.23460363667192,
+   "opt_cost": 0.000598299877562658,
+   "opt_worse_groups": [
+    "Hispanic",
+    "Other"
+   ],
+   "opt_max_harm": 154.6079786416148,
+   "eq_extra": 29.86217056451107,
+   "eq_cost": 0.0008137612757199708,
+   "eq_worse_groups": [],
+   "eq_max_harm": -2.7474843931799,
+   "reopt_extra": 41.3867703232821
+  },
+  "Sensitivity 0.95": {
+   "P16": 0.021025816446310647,
+   "opt_extra": 50.9977704877377,
+   "opt_cost": -0.0008477310077386058,
+   "opt_worse_groups": [
+    "Hispanic",
+    "Other"
+   ],
+   "opt_max_harm": 140.476374581955,
+   "eq_extra": 40.159052833622574,
+   "eq_cost": -0.0005853336049569391,
+   "eq_worse_groups": [],
+   "eq_max_harm": -14.93572589776962,
+   "reopt_extra": 51.7284470132804
+  },
+  "u1->u2, lower 95% limit": {
+   "P16": 0.021022290366434354,
+   "opt_extra": 47.07045939538502,
+   "opt_cost": -0.00018171982286352417,
+   "opt_worse_groups": [
+    "Hispanic",
+    "Other"
+   ],
+   "opt_max_harm": 146.92981775586074,
+   "eq_extra": 35.443721679213546,
+   "eq_cost": 0.00011014582339541334,
+   "eq_worse_groups": [],
+   "eq_max_harm": -9.328197083683168,
+   "reopt_extra": 47.07407226800728
+  },
+  "u1->u2, upper 95% limit": {
+   "P16": 0.020959364689942608,
+   "opt_extra": 48.1132049693276,
+   "opt_cost": -0.00032850380225790676,
+   "opt_worse_groups": [
+    "Hispanic",
+    "Other"
+   ],
+   "opt_max_harm": 145.36734048339883,
+   "eq_extra": 36.719346183895425,
+   "eq_cost": -8.922065663818923e-05,
+   "eq_worse_groups": [],
+   "eq_max_harm": -11.278333315883557,
+   "reopt_extra": 48.243029886080315
+  },
+  "Differences between groups halved": {
+   "P16": 0.02111096593252562,
+   "opt_extra": 38.796181699296206,
+   "opt_cost": 0.0009941730301072926,
+   "opt_worse_groups": [
+    "Hispanic",
+    "Other"
+   ],
+   "opt_max_harm": 185.60773919730386,
+   "eq_extra": 33.45286421408897,
+   "eq_cost": 0.000115671625121605,
+   "eq_worse_groups": [],
+   "eq_max_harm": -6.198240286499345,
+   "reopt_extra": 38.427310430902764
+  },
+  "No differences between groups": {
+   "P16": 0.021154626835301307,
+   "opt_extra": 29.776270108937755,
+   "opt_cost": 0.0023236626981655295,
+   "opt_worse_groups": [
+    "Hispanic",
+    "Other"
+   ],
+   "opt_max_harm": 222.09169681354433,
+   "eq_extra": 30.004360985201593,
+   "eq_cost": 0.00033002797004577644,
+   "eq_worse_groups": [],
+   "eq_max_harm": -0.052986412353225876,
+   "reopt_extra": 34.74618099584964
+  }
+ }
+}
